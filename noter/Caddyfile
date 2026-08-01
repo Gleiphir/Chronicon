@@ -1,0 +1,3 @@
+http://noter.internal {
+  reverse_proxy noter:8080
+}

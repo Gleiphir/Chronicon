@@ -1,0 +1,20 @@
+version: 1
+
+paths:
+  vault: /vault
+  cache: /cache
+  state: /state
+
+web:
+  url_prefix: http://noter.internal
+  listen: 0.0.0.0:8080
+  poll_interval_seconds: 60
+
+scan:
+  sources:
+    - /originals
+  extensions: [jpg, jpeg, heic, heif, png, raf, dng, cr3, arw, nef, mov, mp4]
+  derived:
+    small_max_edge: 512
+    large_max_edge: 2048
+    quality: 82

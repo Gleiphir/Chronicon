@@ -1,0 +1,16 @@
+.git
+.env
+config.yaml
+node_modules/
+dist/
+dist-web/
+coverage/
+src/**/*.test.ts
+vitest.config.ts
+obsidian/
+originals/
+vault/
+cache/
+state/
+**/.DS_Store
+**/Thumbs.db

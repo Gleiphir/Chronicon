@@ -1,0 +1,19 @@
+services:
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:80:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+
+  noter:
+    build: .
+    restart: unless-stopped
+    user: "${UID}:${GID}"
+    volumes:
+      - ${ORIGINALS_PATH}:/originals:ro
+      - ${VAULT_PATH}:/vault
+      - ${CACHE_PATH}:/cache
+      - ${STATE_PATH}:/state
+      - ./config.yaml:/config/config.yaml:ro

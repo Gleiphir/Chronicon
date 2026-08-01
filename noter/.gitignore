@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-web/
+config.yaml
+.env
+coverage/
+*.log
